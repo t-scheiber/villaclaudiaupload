@@ -143,7 +143,7 @@ Before a restored site is reopened, restore its protected receipt/configuration 
 5. Release the tested revision and WordPress updates, purge relevant caches, and repeat the production smoke checks. Verify the active revision and versions directly.
 6. If the release breaks booking, payment, uploads, or administration, preserve error evidence and restore the matching files and database backup. Do not restore an old database over new guest bookings without reconciling those bookings first. Reapply privacy erasure and closed-case controls before reopening.
 
-TranslatePress database optimization is a separate database operation. Back up first, complete the operation in a suitable maintenance window, and check both languages afterward. Renovate, configured in `renovate.json`, proposes repository dependency updates. The validation workflow runs JavaScript checks and isolated PHP tests. Review the test results before accepting an update.
+TranslatePress database optimization is a separate database operation. Back up first, complete the operation in a suitable maintenance window, and check both languages afterward. Dependabot proposes security updates for affected dependencies. The validation workflow runs JavaScript checks and isolated PHP tests. Review the test results before accepting an update.
 
 ## Functional verification matrix
 
@@ -217,7 +217,7 @@ Fresh production checks returned 200 for `/` and `/uploads`, a controlled expire
 
 ## Changes from the old Word document
 
-The updated manual keeps credentials in private access records, records the current public contact details, retains the four verified mailboxes, replaces numeric upload links with token links, corrects accepted document types, distinguishes rates from seasons, and identifies Renovate as the repository dependency updater. It separates mail acceptance from inbox delivery and from official registration. Version numbers and account expiry dates are dated observations so they can be checked again instead of silently becoming permanent instructions.
+The updated manual keeps credentials in private access records, records the current public contact details, retains the four verified mailboxes, replaces numeric upload links with token links, corrects accepted document types and distinguishes rates from seasons. It separates mail acceptance from inbox delivery and from official registration. Version numbers and account expiry dates are dated observations so they can be checked again instead of silently becoming permanent instructions.
 
 
 ## Privacy release verification
